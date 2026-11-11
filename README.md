@@ -35,4 +35,6 @@
 
 [Travel Assistant - WPF](https://github.com/sakii10/Human-Computer-Interaction)
 
+[SCADA (Supervisory Control and Data Acquisition) system](https://github.com/sakii10/scada)
+
 
