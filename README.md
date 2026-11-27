@@ -13,7 +13,7 @@
 
 ---
 
-[![My Skills](https://skillicons.dev/icons?i=java,spring,C#,nodejs,ts,react,angular,python,django,aws,postgresql,mysql,mongodb,androidstudio,unity,blender,git,figma)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,spring,cs,nodejs,ts,react,angular,python,django,aws,postgresql,mysql,mongodb,androidstudio,unity,blender,git,figma)](https://skillicons.dev)
 
 ---
 
